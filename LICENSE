@@ -1,0 +1,21 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Vyaas Ramakrishnan and Shantanu Desai
+
+This repository contains original work by Vyaas Ramakrishnan and
+Shantanu Desai, together with material adapted from the reproduction
+package accompanying:
+
+Hoogkamer et al. (2025)
+https://doi.org/10.5281/zenodo.14823692
+
+The original reproduction package is licensed under the Creative
+Commons Attribution 4.0 International (CC BY 4.0) License.
+
+This repository includes modifications and extensions to that work,
+including the implementation of a frequentist profile-likelihood
+inference workflow and associated analysis tools.
+
+Unless otherwise noted, all original contributions and modifications
+in this repository are distributed under the Creative Commons
+Attribution 4.0 International (CC BY 4.0) License.
